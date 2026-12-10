@@ -17,4 +17,4 @@ def get_days_from_today(date_str):
 # Перевірка
 print(get_days_from_today("2020-10-09"))
 print(get_days_from_today("2027-10-09"))
-print(get_days_from_today("2020.10.09"))
+print(get_days_from_today("2020.10.09"))   
